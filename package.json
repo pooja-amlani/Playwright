@@ -3,7 +3,12 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+     "test": "npx playwright test",
+    "apitest": "npx playwright test tests/api",
+    "codegen": "npx playwright codegen https://demoqa.com",
+    "showreport": "npx playwright show-report"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
